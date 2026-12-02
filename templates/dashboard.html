@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Painel</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container dashboard-container">
+        <h1>Seja bem-vindo</h1>
+        <p>Olá, <strong>{{ nome_usuario }}</strong>! Seja muito bem-vindo ao seu painel.</p>
+        
+        <br>
+        <a href="/logout" class="btn-sair">Sair do Sistema</a>
+    </div>
+</body>
+</html>
